@@ -4,22 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vercal (VRC) — Airdrop Allocation</title>
+<meta name="description" content="Vercal (VRC) pre-launch airdrop. Hold 25 USDT, receive 300 VRC allocation. Distribution 5 January 2027.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Live on BSC</span><span>·</span><span>227 holders</span><span>·</span><span>5670 USDT raised</span><span>·</span><span>Distribution 5 Jan 2027</span><span>·</span><span>On-chain treasury</span><span>·</span>
+    <span>Live on BSC</span><span>·</span><span>227 holders</span><span>·</span><span>5670 USDT raised</span><span>·</span><span>Distribution 5 Jan 2027</span><span>·</span><span>On-chain treasury</span><span>·</span>
+  </div>
+</div>
+
 <header>
   <a class="brand" href="index.html"><span class="dot"></span> Vercal <em>VRC</em></a>
   <nav>
+    <a href="#how">How it works</a>
+    <a href="#token">Tokenomics</a>
+    <a href="#road">Roadmap</a>
     <a href="login.html">Login</a>
     <a href="signup.html" class="btn-sm">Sign Up</a>
-    <a href="contact.html">Contact</a>
   </nav>
 </header>
 
 <section class="hero">
+  <div class="orb o1"></div>
+  <div class="orb o2"></div>
   <p class="tag">Airdrop Allocation Live</p>
   <h1>Vercal <span>(VRC)</span></h1>
   <p class="sub">Hold 25 USDT and receive 300 VRC allocation.</p>
+
   <div class="timer" id="timer">
     <div><b id="d">00</b><i>days</i></div>
     <div><b id="h">00</b><i>hours</i></div>
@@ -27,39 +41,126 @@
     <div><b id="s">00</b><i>seconds</i></div>
   </div>
   <p class="small" id="timerNote">until distribution</p>
-  <a href="signup.html" class="btn">Get Allocation</a>
+
+  <a href="signup.html" class="btn pulse">Get Allocation</a>
+  <p class="small">No wallet connection needed · Off-chain record · On-chain distribution</p>
 </section>
 
-<section class="steps">
-  <div><span>01</span><h3>Hold 25 USDT</h3><p>Deposit to the BEP20 address in your dashboard.</p></div>
-  <div><span>02</span><h3>Get 300 VRC</h3><p>Allocation credited to your account after confirmation.</p></div>
-  <div><span>03</span><h3>Claim 5 Jan 2027</h3><p>Tokens distributed to your wallet.</p></div>
+<section class="strip">
+  <div class="stat reveal"><b id="raised">5670</b><i>USDT raised</i></div>
+  <div class="stat reveal"><b id="holders">227</b><i>holders</i></div>
+  <div class="stat reveal"><b id="slots">423</b><i>slots left</i></div>
+  <div class="stat reveal"><b>100M</b><i>total supply</i></div>
 </section>
 
-<section class="card big">
-  <h2>Allocation</h2>
+<section class="card big reveal" id="alloc">
+  <h2>Allocation progress</h2>
   <p class="amt">25 USDT <span>=</span> 300 VRC</p>
-  <div class="bar"><div id="bar"></div></div>
-  <p class="small"><b id="raised">0</b> / 8000 USDT raised &nbsp;·&nbsp; <b id="slots">320</b> slots left</p>
+  <div class="bar"><div id="bar" style="width:70%"></div></div>
+  <p class="small"><b id="raised2">0</b> of 8000 USDT cap filled</p>
 </section>
 
-<section class="card">
+<section id="how">
+  <h2 class="h2 reveal">How it works</h2>
+  <div class="steps">
+    <div class="reveal"><span>01</span><h3>Hold 25 USDT</h3><p>Send 25 USDT on BEP20 to the treasury address inside your dashboard.</p></div>
+    <div class="reveal"><span>02</span><h3>Get 300 VRC</h3><p>Your allocation is recorded after the transfer confirms. Track it live in your wallet.</p></div>
+    <div class="reveal"><span>03</span><h3>Claim 5 Jan 2027</h3><p>Tokens are distributed on-chain to the BEP20 address you provide.</p></div>
+  </div>
+</section>
+
+<section id="why">
+  <h2 class="h2 reveal">Why Vercal</h2>
+  <div class="grid3">
+    <div class="card feat reveal"><h3>On-chain treasury</h3><p>Every contribution lands in one public address. Verify it on BscScan yourself, any time.</p></div>
+    <div class="card feat reveal"><h3>Fixed allocation</h3><p>25 USDT equals 300 VRC. No tiers, no whitelist lottery, no hidden multipliers.</p></div>
+    <div class="card feat reveal"><h3>Hard cap</h3><p>8000 USDT total. When slots run out, the round closes for good.</p></div>
+    <div class="card feat reveal"><h3>Transparent ledger</h3><p>Allocation is recorded off-chain and published. Distribution is on-chain and verifiable.</p></div>
+    <div class="card feat reveal"><h3>No gas from you</h3><p>Distribution is paid by the treasury. Holders do not touch a contract to claim.</p></div>
+    <div class="card feat reveal"><h3>Support that answers</h3><p>Tickets go straight to the team. Every deposit gets a manual confirmation.</p></div>
+  </div>
+</section>
+
+<section id="token">
+  <h2 class="h2 reveal">Tokenomics</h2>
+  <p class="small center-t reveal">Total supply 100,000,000 VRC. Fixed, no mint function.</p>
+  <div class="card reveal">
+    <div class="tk"><div class="tk-l"><span>Airdrop round</span><b>40%</b></div><div class="tk-b"><div style="width:40%"></div></div></div>
+    <div class="tk"><div class="tk-l"><span>Liquidity</span><b>20%</b></div><div class="tk-b"><div style="width:20%"></div></div></div>
+    <div class="tk"><div class="tk-l"><span>Ecosystem</span><b>15%</b></div><div class="tk-b"><div style="width:15%"></div></div></div>
+    <div class="tk"><div class="tk-l"><span>Team (12 month lock)</span><b>15%</b></div><div class="tk-b"><div style="width:15%"></div></div></div>
+    <div class="tk"><div class="tk-l"><span>Marketing</span><b>10%</b></div><div class="tk-b"><div style="width:10%"></div></div></div>
+  </div>
+</section>
+
+<section id="ex">
+  <h2 class="h2 reveal">Planned listings</h2>
+  <p class="small center-t reveal">Top-tier venues targeted for the listing roadmap.</p>
+  <div class="logos">
+    <span class="reveal">BINANCE</span><span class="reveal">BYBIT</span><span class="reveal">OKX</span><span class="reveal">BITGET</span>
+    <span class="reveal">GATE.IO</span><span class="reveal">MEXC</span><span class="reveal">KUCOIN</span>
+  </div>
+  <p class="small center-t reveal">Listings are planned, not confirmed. No venue has signed yet.</p>
+</section>
+
+<section id="road">
+  <h2 class="h2 reveal">Roadmap</h2>
+  <div class="road">
+    <div class="reveal done-step"><b>Q4 2026</b><h3>Airdrop round live</h3><p>Treasury opened, allocation ledger public, support desk running.</p></div>
+    <div class="reveal"><b>Q1 2027</b><h3>Distribution</h3><p>5 January distribution, DEX pool seeded, first liquidity locked.</p></div>
+    <div class="reveal"><b>Q2 2027</b><h3>Centralised listings</h3><p>Audit published, market maker onboarded, CEX applications filed.</p></div>
+    <div class="reveal"><b>Q3 2027</b><h3>Staking</h3><p>Holder staking pool, mobile wallet, referral programme.</p></div>
+    <div class="reveal"><b>Q4 2027</b><h3>Governance</h3><p>On-chain voting for treasury spend and next round parameters.</p></div>
+  </div>
+</section>
+
+<section class="card reveal">
   <h2>Treasury</h2>
   <p class="small">All contributions are traceable on-chain.</p>
   <code id="treasury">—</code>
   <p><a id="scan" href="#" target="_blank" rel="noopener">View on BscScan</a></p>
 </section>
 
-<section class="listings">
-  <p class="small">Planned listings</p>
-  <div class="logos">
-    <span>BINANCE</span><span>BITGET</span><span>GATE.IO</span><span>MEXC</span><span>KUCOIN</span>
+<section id="team">
+  <h2 class="h2 reveal">Team</h2>
+  <div class="grid3">
+    <div class="card person reveal"><div class="av">R</div><h3>Rafay</h3><p class="small">Founder</p></div>
+    <div class="card person reveal"><div class="av">H</div><h3>Hamza</h3><p class="small">Lead Developer</p></div>
+    <div class="card person reveal"><div class="av">A</div><h3>Ali</h3><p class="small">Community</p></div>
   </div>
 </section>
 
+<section id="faq">
+  <h2 class="h2 reveal">Questions</h2>
+  <details class="reveal"><summary>What exactly do I get?</summary><p>A 300 VRC allocation recorded against your account for a 25 USDT contribution.</p></details>
+  <details class="reveal"><summary>Which network do I send on?</summary><p>BEP20 (BNB Smart Chain) only. Sending on another chain loses the funds.</p></details>
+  <details class="reveal"><summary>When do tokens arrive?</summary><p>On 5 January 2027, to the BEP20 address you enter in the Withdraw tab.</p></details>
+  <details class="reveal"><summary>How many accounts can I make?</summary><p>One per person. Duplicate deposits from the same person are merged.</p></details>
+  <details class="reveal"><summary>Is my money refundable?</summary><p>No. Contributions are non-refundable once confirmed.</p></details>
+  <details class="reveal"><summary>Is VRC listed yet?</summary><p>No. Listings are planned for 2027 and not confirmed by any exchange.</p></details>
+  <details class="reveal"><summary>How do I know it is not a scam?</summary><p>Open the treasury address on BscScan and match every contribution yourself.</p></details>
+</section>
+
+<section id="com">
+  <h2 class="h2 reveal">Community</h2>
+  <div class="logos">
+    <span class="reveal">X / TWITTER</span><span class="reveal">TELEGRAM</span><span class="reveal">DISCORD</span>
+  </div>
+</section>
+
+<section class="cta reveal">
+  <h2>423 slots left</h2>
+  <p class="small">The round closes at 8000 USDT. Allocation is first come, first served.</p>
+  <a href="signup.html" class="btn pulse">Get Allocation</a>
+</section>
+
 <footer>
-  <p>Vercal is a pre-launch token. Allocation is recorded off-chain and distributed on-chain on the distribution date. Contributions are non-refundable.</p>
-  <p><a href="terms.html">Terms</a> · <a href="contact.html">Support</a></p>
+  <div class="fcols">
+    <div><h4>Vercal</h4><p class="small">Pre-launch token. Allocation recorded off-chain, distributed on-chain on 5 January 2027. Contributions are non-refundable.</p></div>
+    <div><h4>Product</h4><a href="#how">How it works</a><a href="#token">Tokenomics</a><a href="#road">Roadmap</a></div>
+    <div><h4>Support</h4><a href="contact.html">Contact</a><a href="#faq">FAQ</a><a href="terms.html">Terms</a></div>
+  </div>
+  <p class="small copy">© 2026 Vercal. Listings are planned, not confirmed.</p>
 </footer>
 
 <script src="app.js"></script>
