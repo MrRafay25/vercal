@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wallet — Vercal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><span class="dot"></span> Vercal</a>
+  <nav><a href="#" id="out">Logout</a></nav>
+</header>
+
+<div class="wrap">
+  <div class="grid2">
+    <div class="card"><p class="small">USDT Balance</p><p class="num" id="bal">0.00</p></div>
+    <div class="card"><p class="small">VRC Allocation</p><p class="num" id="alloc">0</p></div>
+  </div>
+  <p class="ok" id="congrats" hidden>Congratulations, you have successfully gained 300 Vercal.</p>
+
+  <div class="tabs">
+    <button class="tab active" data-t="dep">Deposit</button>
+    <button class="tab" data-t="wd">Withdraw</button>
+    <button class="tab" data-t="al">Allocation</button>
+  </div>
+
+  <div class="card" id="p-dep">
+    <div class="nets">
+      <button class="net active" data-n="BEP20">BEP20</button>
+      <button class="net" data-n="TRC20">TRC20</button>
+    </div>
+    <p class="warn">BEP20 (BSC) network only</p>
+    <code id="addr">—</code>
+    <img id="qr" alt="QR">
+    <button class="btn" id="sent">I have sent</button>
+    <p class="small" id="state"></p>
+  </div>
+
+  <div class="card" id="p-wd" hidden>
+    <input id="waddr" placeholder="Your BEP20 address">
+    <input id="wamt" type="number" placeholder="Amount">
+    <button class="btn" id="wgo">Request Withdrawal</button>
+    <p class="small" id="wstate"></p>
+  </div>
+
+  <div class="card" id="p-al" hidden>
+    <p class="small" id="altext">No allocation yet. Hold 25 USDT to unlock 300 VRC.</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+const email = localStorage.getItem('vc_session');
+if (!email) location.href = 'login.html';
+document.getElementById('out').onclick = e => {
+  e.preventDefault();
+  localStorage.removeItem('vc_session');
+  location.href = 'index.html';
+};
+</script>
+</body>
+</html>

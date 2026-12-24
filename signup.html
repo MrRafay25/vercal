@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign Up — Vercal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+<div class="card form">
+  <h2>Create Account</h2>
+  <input id="email" type="email" placeholder="Email">
+  <input id="pass" type="password" placeholder="Password">
+  <input id="pass2" type="password" placeholder="Repeat password">
+  <p class="err" id="err"></p>
+  <button class="btn" id="go">Sign Up</button>
+  <p class="small">Already registered? <a href="login.html">Login</a></p>
+</div>
+<script src="app.js"></script>
+<script>
+document.getElementById('go').onclick = () => {
+  const e = document.getElementById('email').value.trim().toLowerCase();
+  const p = document.getElementById('pass').value;
+  const p2 = document.getElementById('pass2').value;
+  const err = document.getElementById('err');
+  if (!e || !p) return err.textContent = 'Fill all fields';
+  if (p !== p2) return err.textContent = 'Passwords do not match';
+  if (localStorage.getItem('vc_' + e)) return err.textContent = 'Email already registered';
+  localStorage.setItem('vc_' + e, JSON.stringify({ email: e, password: p, balance: 0, allocation: 0 }));
+  localStorage.setItem('vc_session', e);
+  location.href = 'dashboard.html';
+};
+</script>
+</body>
+</html>

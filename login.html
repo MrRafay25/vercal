@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login — Vercal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+<div class="card form">
+  <h2>Login</h2>
+  <input id="email" type="email" placeholder="Email">
+  <input id="pass" type="password" placeholder="Password">
+  <p class="err" id="err"></p>
+  <button class="btn" id="go">Login</button>
+  <p class="small">No account? <a href="signup.html">Sign Up</a></p>
+</div>
+<script src="app.js"></script>
+<script>
+document.getElementById('go').onclick = async () => {
+  const e = document.getElementById('email').value.trim().toLowerCase();
+  const p = document.getElementById('pass').value;
+  const err = document.getElementById('err');
+  const u = await findUser(e);
+  if (!u || u.password !== p) return err.textContent = 'Wrong email or password';
+  localStorage.setItem('vc_session', e);
+  location.href = 'dashboard.html';
+};
+</script>
+</body>
+</html>

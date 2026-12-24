@@ -1,0 +1,55 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#06080a;color:#e6edf3;font-family:system-ui,sans-serif;line-height:1.5}
+a{color:#22ff88;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #161d26;position:sticky;top:0;background:#06080add;backdrop-filter:blur(8px);z-index:9}
+.brand{font-weight:800;letter-spacing:-.5px;color:#fff;display:flex;align-items:center;gap:8px}
+.brand em{font-style:normal;color:#22ff88;font-size:12px;border:1px solid #22ff8844;padding:2px 6px;border-radius:6px}
+.dot{width:10px;height:10px;border-radius:50%;background:#22ff88;box-shadow:0 0 12px #22ff88}
+nav{display:flex;gap:14px;align-items:center;font-size:14px}
+.btn-sm{border:1px solid #22ff88;padding:6px 12px;border-radius:8px}
+.hero{text-align:center;padding:70px 20px 50px}
+.tag{color:#22ff88;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:clamp(38px,9vw,72px);letter-spacing:-2px;line-height:1}
+h1 span{color:#4a5a6a;font-weight:400}
+.sub{color:#8b98a5;margin:14px 0 30px}
+.timer{display:flex;gap:10px;justify-content:center;margin-bottom:8px}
+.timer div{background:#0d1117;border:1px solid #1b2430;border-radius:12px;padding:12px 10px;min-width:66px}
+.timer b{display:block;font-family:ui-monospace,monospace;font-size:24px;color:#fff}
+.timer i{font-size:10px;color:#5d6b7a;text-transform:uppercase;letter-spacing:1px}
+.small{color:#6f7d8c;font-size:13px}
+.btn{display:inline-block;margin-top:26px;background:#22ff88;color:#04140a;font-weight:800;border:0;padding:14px 28px;border-radius:12px;cursor:pointer;font-size:15px;box-shadow:0 0 26px #22ff8833;width:100%}
+section{padding:0 20px;margin:0 auto 22px;max-width:720px}
+.card{background:#0b1016;border:1px solid #1b2430;border-radius:16px;padding:20px;margin-bottom:18px}
+.card h2{font-size:15px;margin-bottom:12px;color:#9fb0c0;font-weight:600}
+.big{text-align:center}
+.amt{font-family:ui-monospace,monospace;font-size:26px;color:#fff;margin:6px 0 16px}
+.amt span{color:#22ff88}
+.bar{height:8px;background:#151d26;border-radius:99px;overflow:hidden;margin-bottom:10px}
+.bar div{height:100%;width:0;background:linear-gradient(90deg,#22ff88,#8b5cf6);transition:.4s}
+.steps{display:grid;gap:12px}
+.steps div{background:#0b1016;border:1px solid #1b2430;border-radius:14px;padding:16px}
+.steps span{color:#22ff88;font-family:ui-monospace,monospace;font-size:12px}
+.steps h3{font-size:15px;margin:6px 0}
+.listings{text-align:center;padding:20px}
+.logos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px}
+.logos span{border:1px solid #1b2430;border-radius:8px;padding:8px 12px;font-size:11px;letter-spacing:1px;color:#6f7d8c}
+footer{border-top:1px solid #161d26;padding:26px 20px;text-align:center;font-size:12px;color:#5d6b7a}
+code{display:block;background:#06080a;border:1px dashed #1b2430;border-radius:8px;padding:12px;font-size:12px;word-break:break-all;color:#9fb0c0;margin:8px 0}
+.center{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+.form{width:100%;max-width:400px}
+input,textarea{width:100%;background:#06080a;border:1px solid #1b2430;border-radius:10px;padding:13px;color:#fff;margin-bottom:12px;font-size:14px;font-family:inherit}
+input:focus,textarea:focus{outline:1px solid #22ff8844;border-color:#22ff88}
+.err{color:#ff6b6b;font-size:13px;min-height:18px}
+.ok{color:#22ff88;font-size:13px;margin-bottom:14px}
+.warn{color:#ffb020;font-size:12px;margin-bottom:10px}
+.wrap{max-width:640px;margin:0 auto;padding:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.num{font-family:ui-monospace,monospace;font-size:30px;color:#fff}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tab{flex:1;background:#0b1016;border:1px solid #1b2430;color:#8b98a5;padding:11px;border-radius:10px;cursor:pointer;font-size:13px}
+.tab.active{background:#22ff88;color:#04140a;font-weight:700;border-color:#22ff88}
+.nets{display:flex;gap:8px;margin-bottom:12px}
+.net{flex:1;background:#06080a;border:1px solid #1b2430;color:#8b98a5;padding:11px;border-radius:10px;cursor:pointer}
+.net.active{border-color:#22ff88;color:#22ff88}
+#qr{display:block;width:180px;height:180px;margin:12px auto;background:#fff;padding:8px;border-radius:10px}
+.done{color:#22ff88;font-family:ui-monospace,monospace;font-size:16px}
